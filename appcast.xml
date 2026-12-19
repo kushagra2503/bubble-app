@@ -3,6 +3,15 @@
     <channel>
         <title>Bubble</title>
         <item>
+            <title>0.2.5</title>
+            <pubDate>Sun, 20 Dec 2026 02:23:50 +0530</pubDate>
+            <sparkle:version>202612192053</sparkle:version>
+            <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.2.5/bubble-0.2.5.dmg" length="46626234" type="application/octet-stream" sparkle:edSignature="D2rQp53wens5IlFGmUQg+uEUaWOD56vYWQgM39+mltjJ7nqVK87jWNPxMOV2ffEXFmwqILR2o8AqBDMGvTaUBQ=="/>
+        </item>
+        <item>
             <title>0.2.4</title>
             <pubDate>Sat, 19 Dec 2026 21:25:50 +0530</pubDate>
             <sparkle:version>202612191555</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.2.3/bubble-0.2.3.dmg" length="46542794" type="application/octet-stream" sparkle:edSignature="g+LC35+/bvkz7Oix7tUYhtx4JVv0fvHBp4KFK1m+/l0MacPzxvw4Iw5acQR3tlFw/VZzTPYMwdrmTnzuHX9eCw=="/>
-        </item>
-        <item>
-            <title>0.2.2</title>
-            <pubDate>Sat, 19 Dec 2026 02:43:40 +0530</pubDate>
-            <sparkle:version>202612182113</sparkle:version>
-            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.2.2/bubble-0.2.2.dmg" length="46538231" type="application/octet-stream" sparkle:edSignature="/znNMTirnwCSJ7ZmhAqPWGR4icxBiCJFDite7I+0SX5PRkMPBq8AXwqTc0gcSW/QBdNObqTssx1B5Ljd1mGhBg=="/>
         </item>
     </channel>
 </rss>
