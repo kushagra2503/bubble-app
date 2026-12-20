@@ -3,6 +3,15 @@
     <channel>
         <title>Bubble</title>
         <item>
+            <title>0.2.6</title>
+            <pubDate>Sun, 20 Dec 2026 18:54:21 +0530</pubDate>
+            <sparkle:version>202612201323</sparkle:version>
+            <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.2.6/bubble-0.2.6.dmg" length="46645622" type="application/octet-stream" sparkle:edSignature="mTSoORKcGxSWKt45N+ARVfIjctnn1lcQ2inLD05b43rCahN98JzE9ZzErWBUJQ6Wjevt8dxVJcnqFm0jhPN9AQ=="/>
+        </item>
+        <item>
             <title>0.2.5</title>
             <pubDate>Sun, 20 Dec 2026 02:23:50 +0530</pubDate>
             <sparkle:version>202612192053</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.2.4/bubble-0.2.4.dmg" length="46596475" type="application/octet-stream" sparkle:edSignature="qGlRBTacBOp2msJpqFpZNnW/PmbnTTLLrClzTF//HcWHasWMYHJRbSEyAgSBw5HfAMYwx3DIh8CKIyrv4hg2DA=="/>
-        </item>
-        <item>
-            <title>0.2.3</title>
-            <pubDate>Sat, 19 Dec 2026 15:04:02 +0530</pubDate>
-            <sparkle:version>202612190933</sparkle:version>
-            <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.2.3/bubble-0.2.3.dmg" length="46542794" type="application/octet-stream" sparkle:edSignature="g+LC35+/bvkz7Oix7tUYhtx4JVv0fvHBp4KFK1m+/l0MacPzxvw4Iw5acQR3tlFw/VZzTPYMwdrmTnzuHX9eCw=="/>
         </item>
     </channel>
 </rss>
