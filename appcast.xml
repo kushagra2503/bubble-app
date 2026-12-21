@@ -3,6 +3,15 @@
     <channel>
         <title>Bubble</title>
         <item>
+            <title>0.2.7</title>
+            <pubDate>Mon, 21 Dec 2026 11:32:56 +0530</pubDate>
+            <sparkle:version>202612210602</sparkle:version>
+            <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.2.7/bubble-0.2.7.dmg" length="46627446" type="application/octet-stream" sparkle:edSignature="ITXdgiruQLeDEKBXXUd1OJmP6IvaVopjWhwChZJjmfKb/46eiBLqEPmg9ogrSTx+ND9HO6TOSIvaI7VQSQuNCw=="/>
+        </item>
+        <item>
             <title>0.2.6</title>
             <pubDate>Sun, 20 Dec 2026 18:54:21 +0530</pubDate>
             <sparkle:version>202612201323</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.2.5/bubble-0.2.5.dmg" length="46626234" type="application/octet-stream" sparkle:edSignature="D2rQp53wens5IlFGmUQg+uEUaWOD56vYWQgM39+mltjJ7nqVK87jWNPxMOV2ffEXFmwqILR2o8AqBDMGvTaUBQ=="/>
-        </item>
-        <item>
-            <title>0.2.4</title>
-            <pubDate>Sat, 19 Dec 2026 21:25:50 +0530</pubDate>
-            <sparkle:version>202612191555</sparkle:version>
-            <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.2.4/bubble-0.2.4.dmg" length="46596475" type="application/octet-stream" sparkle:edSignature="qGlRBTacBOp2msJpqFpZNnW/PmbnTTLLrClzTF//HcWHasWMYHJRbSEyAgSBw5HfAMYwx3DIh8CKIyrv4hg2DA=="/>
         </item>
     </channel>
 </rss>
