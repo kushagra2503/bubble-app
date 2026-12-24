@@ -3,6 +3,15 @@
     <channel>
         <title>Bubble</title>
         <item>
+            <title>0.4.0</title>
+            <pubDate>Thu, 24 Dec 2026 15:45:57 +0530</pubDate>
+            <sparkle:version>202612241015</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.4.0/cosmox-0.4.0.dmg" length="46437816" type="application/octet-stream" sparkle:edSignature="CRhNiKDdlXeWa61xTW3M6h0iqilz5KE698EdI+5l0aobNeOhotqFMOQORviSv71mGMLPn1GsA5thZgZIf2aXCQ=="/>
+        </item>
+        <item>
             <title>0.3.0</title>
             <pubDate>Thu, 24 Dec 2026 15:09:46 +0530</pubDate>
             <sparkle:version>202612240939</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.3.0/cosmox-0.3.0.dmg" length="46430686" type="application/octet-stream" sparkle:edSignature="WCh99YDI3EWREgG9la+g1G2rEDXHsRgLh76FTQg7vCxXSXXk29/ezl+ssG3Gkk27EIRqQtU9bV+zp5V2i9//CA=="/>
-        </item>
-        <item>
-            <title>0.2.7</title>
-            <pubDate>Mon, 21 Dec 2026 11:32:56 +0530</pubDate>
-            <sparkle:version>202612210602</sparkle:version>
-            <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/kushagra2503/bubble-app/releases/download/v0.2.7/bubble-0.2.7.dmg" length="46627446" type="application/octet-stream" sparkle:edSignature="ITXdgiruQLeDEKBXXUd1OJmP6IvaVopjWhwChZJjmfKb/46eiBLqEPmg9ogrSTx+ND9HO6TOSIvaI7VQSQuNCw=="/>
         </item>
     </channel>
 </rss>
